@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <title>Skills Test: SIRB Hotdogs</title>
+</head>
+<body>
+
+    <form>
+        <h2>Menu</h2>
+
+        <label>Hotdog Buns</label>
+        <input type="checkbox" id="menu1" value="150"><br>
+
+        <label>Cheesy Hotdog Buns</label>
+        <input type="checkbox" id="menu2" value="100"><br>
+
+        <label>Cheesy Fries</label>
+        <input type="checkbox" id="menu3" value="50"><br>
+
+        <label>Coca-Cola</label>
+        <input type="checkbox" id="menu4" value="40"><br>
+            
+        <h2>Customer Information</h2>
+        <label for="name">Name:</label><br>
+        <input type="text" id="name"><br>
+        <label for="contact">Contact Number:</label><br>
+        <input type="number" id="contact"><br>
+        <label for="address">Address:</label><br>
+        <input type="text" id="address"><br>
+        <input type="button" value="Order now" py-click="ordering_form">
+
+    </form>
+    <div id="output"></div>
+    <py-script src="main.py"></py-script>
+    
+</body>
+</html>
